@@ -46,6 +46,7 @@ def make_mlp_pipeline(preprocessor):
 def all_pipelines(preprocessor):
     return {
         "Logistic Regression": make_logistic_pipeline(preprocessor),
+        "Tuned Logistic Regression": make_tuned_logistic_pipeline(preprocessor),
         "Decision Tree": make_decision_tree_pipeline(preprocessor),
         "Random Forest": make_random_forest_pipeline(preprocessor),
         "MLP Neural Network": make_mlp_pipeline(preprocessor),
