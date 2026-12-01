@@ -3,7 +3,7 @@
 This repository contains our group's machine learning project analyzing the Kaggle Telco Customer Churn dataset.
 
 ## Repository Files
-* `M6_Telco_CustomerChurn_GroupProject.ipynb` — Main project notebook for final submission.
+* `Module 6 Kaggle Project.ipynb.ipynb` — Main project notebook for final submission.
 * `WA_Fn-UseC_-Telco-Customer-Churn.csv` — Telco Customer Churn dataset.
 
 ---
